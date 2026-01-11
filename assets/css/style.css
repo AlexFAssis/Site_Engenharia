@@ -1,0 +1,62 @@
+body { font-family: 'Roboto', sans-serif; }
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    color: white;
+    padding: 100px 0;
+}
+.card-projeto:hover { transform: translateY(-5px); transition: 0.3s; }
+
+#area-principal, #conteudo-home {
+    transition: opacity 0.4s ease-in-out;
+}
+/* Classe de animação para os arquivos externos */
+.animate-in {
+    animation: fadeIn 0.5s forwards;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* CSS Filtro de Tipo de Projeto */
+.projeto-item {
+    transition: all 0.3s ease-in-out;
+}
+
+.filter-btn.active {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Botão Whatsapp */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 40px;
+    right: 40px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50%; /* Garante que é um círculo perfeito */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    text-decoration: none !important; /* Remove sublinhados do link */
+    padding: 0; /* Remove qualquer preenchimento interno */
+    line-height: 0; /* Remove espaço de linha de texto */
+}
+
+.whatsapp-float svg {
+    margin: 0;
+    padding: 0;
+    display: block; /* Remove espaços vazios abaixo do vetor */
+}
+
+.whatsapp-float:hover {
+    background-color: #128c7e;
+    transform: scale(1.1);
+    color: white;
+}

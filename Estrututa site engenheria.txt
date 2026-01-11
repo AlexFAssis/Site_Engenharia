@@ -1,0 +1,10 @@
+Estrutura Sugerida (Mapa do Site)
+1 - Home: Um banner de impacto (Hero) com uma obra realizada e uma frase forte.
+
+2 - Portfólio (Projetos): Galeria de fotos com filtros (ex: Residencial, Comercial, Industrial).
+
+3 - Blog/Dicas: Área para artigos rápidos sobre materiais, reformas ou legislação.
+
+4 - Serviços: Lista do que ele oferece (Cálculo estrutural, Laudos, Acompanhamento de obra).
+
+5 - Contato: Formulário direto e botões para WhatsApp/LinkedIn.
